@@ -31,9 +31,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ## STEP-4: Extrude Sketch in XY Plane
 1.	Select Extrude.
 2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+3.	Type in the value of 8mm. 
+4.	Press ENTER to accept the value.
 
 ## STEP-5:  Start the sketch command
    Select Sketch > Create Sketch.
@@ -58,53 +57,41 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## STEP-9: Create a TRIANGLE 
 1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+2.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
+3.	Click Finish Sketch after completing.
 
 ## STEP-10:  Extrude TRIANGLE
 1.	Select Extrude.
 2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+3.	Type in the value of 6mm in both direction option. 
+4.	Press ENTER to accept the value.
 
 ## STEP-11: Create a PENTAGON 
 1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+2.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
+3.	Click Finish Sketch after completing.
 
 ## STEP-12: Extrude PENTAGON
 1.	Select Extrude.
 2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
+3.	Type in the value of 10mm. 
 5.	Press ENTER to accept the value.
 
 ## STEP-13: Create a CIRCLE 
 1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+2.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
+3.	Click Finish Sketch after completing.
 
 ## STEP-14:  Extrude CIRCLE 
 1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
+2.	Type in the value of 10mm on both side. 
+3.	Press ENTER to accept the value.
 
 ## INPUT:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cec0780e-8791-4be4-8545-c36e78ce9a69" />
 
 Output:
+<img width="1272" height="856" alt="image" src="https://github.com/user-attachments/assets/0c5a9d2a-6e32-4917-a28b-ae2f4ba52f51" />
 
 
 ## RESULT: 
