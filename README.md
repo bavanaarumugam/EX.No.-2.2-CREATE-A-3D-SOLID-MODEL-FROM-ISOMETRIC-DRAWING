@@ -72,7 +72,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 2.	Select the PENTAGON sketch.
 3.	Type in the value of 10mm. 
 5.	Press ENTER to accept the value.
-   ![Uploading image.png…]()
+   <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5484cfad-f388-4c0b-87c3-30b5ebe98050" />
+
 
 
 ## STEP-13: Create a CIRCLE 
