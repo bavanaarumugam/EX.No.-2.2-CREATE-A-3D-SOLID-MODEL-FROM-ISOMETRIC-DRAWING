@@ -16,23 +16,20 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## STEP-3: Create a Sketch 
 1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+2.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
+3.  Select Sketch > Arc > Center point arc.
+4.  Type the Tab button and enter the values R 18mm
+5.  Select Sketch > circle > Center point circle.
+6. Type the Tab button and enter the values dia 16mm
+7. Click Finish Sketch after completing.
 
 ## STEP-4: Extrude Sketch in XY Plane
 1.	Select Extrude.
 2.	Select the sketch.
 3.	Type in the value of 8mm. 
 4.	Press ENTER to accept the value.
+   <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1d353ae0-c4d1-4485-bf91-348430ec1405" />
+
 
 ## STEP-5:  Start the sketch command
    Select Sketch > Create Sketch.
@@ -42,11 +39,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
   
 ## STEP-7: Create a RECTANGLE 
 1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+2.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
+3.	Click Finish Sketch after completing.
 
 ## STEP-8:  Extrude RECTANGLE 
 1.	Select Extrude.
@@ -54,6 +48,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3.	Click again to place the value.
 4.	Type in the value of 32mm. 
 5.	Press ENTER to accept the value.
+   <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/982df648-90ba-4c88-93a0-3e016dbb39dd" />
+
 
 ## STEP-9: Create a TRIANGLE 
 1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
@@ -76,6 +72,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 2.	Select the PENTAGON sketch.
 3.	Type in the value of 10mm. 
 5.	Press ENTER to accept the value.
+   ![Uploading image.png…]()
+
 
 ## STEP-13: Create a CIRCLE 
 1.	Select Sketch > CIRCLE > CENTER CIRCLE.
@@ -87,10 +85,11 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 2.	Type in the value of 10mm on both side. 
 3.	Press ENTER to accept the value.
 
-## INPUT:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cec0780e-8791-4be4-8545-c36e78ce9a69" />
+
 
 Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cec0780e-8791-4be4-8545-c36e78ce9a69" />
+
 <img width="1275" height="858" alt="image" src="https://github.com/user-attachments/assets/5b14303f-faa8-4193-8022-6fca0dc476f3" />
 
 
